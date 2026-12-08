@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1e1b19">
+<title>Brian Franck: Python Developer and Data Analyst</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 32 32%27%3E%3Crect x=%272%27 y=%279%27 width=%2713%27 height=%2713%27 rx=%273%27 fill=%27%23ec5f8f%27/%3E%3Crect x=%2717%27 y=%279%27 width=%2713%27 height=%2713%27 rx=%273%27 fill=%27%234a2d8f%27/%3E%3C/svg%3E">
+<meta name="description" content="Brian Franck: Python developer and data analyst. Messy data in, clear answers out: automation, data analysis and machine learning in Python.">
+<meta property="og:title" content="Brian Franck: Python developer and data analyst">
+<meta property="og:description" content="Messy data in, clear answers out. Automation, data analysis and machine learning in Python.">
+<meta property="og:image" content="https://brianffranck.github.io/share.png">
+<meta property="og:url" content="https://brianffranck.github.io/">
+<link rel="canonical" href="https://brianffranck.github.io/">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=DM+Mono&display=swap" rel="stylesheet">
+<style>
+/* VOICE bold and energetic: short, direct, confident, never hype
+   IDEA messy data in, clear answers out: a lens shows the client's own mess already sorted
+   PICTURE the portrait beside a full-width strip of messy files, tables, points, signals and code; the cursor is the cleaning lens
+   COLOUR graphite #1e1b19 from the photo, slide white #f4f2f5, eosin #ec5f8f, hematoxylin #4a2d8f, warm grey #a59c93
+   TYPE Archivo expanded 800 for display, Archivo normal width for text: one family, two widths
+   LAYOUT name and pitch left, portrait right overlapping the tissue strip; light ruled sections; violet Iris band; graphite close */
+:root{color-scheme:light dark;--paper:light-dark(#f4f2f5,#2a2623);--ink:light-dark(#1e1b19,#efebe6);--soft:light-dark(#625a63,#aaa29a);--rule:light-dark(#d9d4dc,#46403c);--card:light-dark(#ffffff,#332e2a);--hema:light-dark(#4a2d8f,#a993e6);--eos:#ec5f8f;--graph:#1e1b19;--warm:#a59c93;--slide:#f4f2f5;--deep:#26184d}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-tap-highlight-color:rgba(236,95,143,.2)}
+@media(pointer:fine){html{overscroll-behavior:none}}
+.skip{position:absolute;left:16px;top:-60px;z-index:50;background:var(--eos);color:#1e1b19;padding:10px 16px;border-radius:8px;font-weight:700;text-decoration:none}
+.skip:focus{top:12px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+a,button{touch-action:manipulation}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.6 "Archivo",system-ui,sans-serif;font-stretch:100%;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg,canvas{max-width:100%;display:block}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,18px,env(safe-area-inset-left,0px));padding-right:max(5vw,18px,env(safe-area-inset-right,0px))}
+.band{padding-top:clamp(56px,8vw,120px);padding-bottom:clamp(56px,8vw,120px)}
+h1,h2,h3{margin:0;font-weight:800;font-stretch:125%;letter-spacing:-.025em;line-height:1.02;text-wrap:balance}
+h2{font-size:clamp(32px,4.4vw,54px)}
+h3{font-size:22px;letter-spacing:-.015em;line-height:1.15}
+p{margin:0;text-wrap:pretty}
+ul,ol{list-style:none;margin:0;padding:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;border:1.5px solid transparent;transition:transform .15s,background .15s,color .15s}
+.btn:hover{transform:translateY(-2px)}
+.pink{background:var(--eos);color:#1e1b19}
+.pink:hover{background:#ff7aa6}
+.line{border-color:currentColor;color:inherit;background:transparent}
+.line:hover{background:var(--slide);color:#1e1b19;border-color:var(--slide)}
+a:focus-visible,.btn:focus-visible,canvas:focus-visible{outline:3px solid var(--eos);outline-offset:3px}
+nav{position:sticky;top:0;z-index:20;background:var(--graph);border-bottom:1px solid #3a3531;color:var(--slide)}
+nav .wrap{display:flex;align-items:center;gap:28px;min-height:64px;flex-wrap:wrap}
+.mark{font-weight:900;font-stretch:125%;text-decoration:none;font-size:18px;letter-spacing:-.02em;margin-right:auto;display:flex;align-items:center;gap:10px}
+.mark i{position:relative;width:12px;height:12px;border-radius:3px;background:var(--eos)}
+.mark i::after{content:"";position:absolute;left:14px;top:0;width:12px;height:12px;border-radius:3px;background:var(--hema)}
+nav .links{display:flex;gap:26px}
+nav .links a{text-decoration:none;color:var(--warm);font-weight:500}
+nav .links a:hover{color:var(--slide)}
+nav .btn{min-height:42px;padding:0 18px;font-size:15px}
+.hero{background:var(--graph);color:var(--slide);position:relative;overflow:hidden;padding-bottom:16px}
+.top{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,.62fr);gap:32px 56px;padding-top:clamp(40px,6vw,84px);position:relative;z-index:2}
+.top>div:first-child{container-type:inline-size}
+.hero h1{font-size:min(78px,9.6cqi);font-stretch:112%;line-height:.98;letter-spacing:-.035em;color:#fff}
+.hero h1 span{display:block;white-space:nowrap}
+.hero h1 span+span{color:var(--eos)}
+.role{font-size:clamp(19px,1.8vw,23px);font-weight:500;margin-top:28px;letter-spacing:-.01em;max-width:30em}
+.role b{font-weight:800;color:#fff}
+.pitch{font-size:18px;color:var(--warm);max-width:31em;margin-top:10px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.who{position:relative;align-self:end;margin-bottom:-72px}
+.who img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;object-position:50% 30%;border-radius:12px;border:1px solid #3a3531}
+.assure{display:flex;align-items:center;gap:10px;margin-top:22px;font-size:15px;color:var(--slide)}
+.assure svg{width:18px;height:18px;flex:none}
+.strip{position:relative;height:clamp(240px,24vw,320px);margin-top:clamp(36px,5vw,60px);cursor:crosshair;touch-action:pan-y}
+.strip canvas{position:absolute;inset:0;width:100%;height:100%}
+.hint{display:flex;justify-content:space-between;gap:12px 32px;flex-wrap:wrap;padding-block:16px 0;font-size:15px;color:var(--warm);position:relative;z-index:2}
+.hint b{color:var(--slide);font-weight:600}
+.hint .ctl{display:flex;align-items:center;gap:16px}
+.pause{font:inherit;font-weight:600;color:var(--slide);background:transparent;border:1px solid #4a443f;border-radius:8px;min-height:36px;padding:0 14px;cursor:pointer;white-space:nowrap;transition:border-color .15s}
+.pause:hover{border-color:var(--slide)}
+.pause:focus-visible{outline:3px solid var(--eos);outline-offset:2px}
+.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:34px 0 48px;border-top:1px solid #3a3531;margin-top:18px;position:relative;z-index:2}
+.facts b{display:block;font-variant-numeric:tabular-nums;font-size:clamp(30px,3.4vw,44px);font-weight:800;font-stretch:125%;letter-spacing:-.03em;line-height:1.05}
+.facts span{color:var(--warm);font-size:15px}
+.split{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:32px 72px;align-items:start}
+.lead{color:var(--soft);font-size:18px;margin-top:18px;max-width:28em}
+.sticky{position:sticky;top:110px}
+.svc li{display:grid;grid-template-columns:56px minmax(0,1fr);gap:4px 22px;padding:26px 0;border-top:1px solid var(--rule)}
+.svc li:last-child{border-bottom:1px solid var(--rule)}
+.svc li>svg{width:56px;height:56px;grid-row:span 4}
+.svc .time{grid-column:2}
+.svc h3{font-size:24px}
+.svc p{color:var(--soft);margin-top:6px}
+.svc .gets{font-size:15px;color:var(--ink);margin-top:10px}
+.svc .gets b{color:var(--hema)}
+.svc .time{display:flex;align-items:center;gap:8px;font-size:14px;color:var(--soft);margin-top:6px}
+.svc .time svg{width:15px;height:15px;flex:none}
+.svc-cta{display:flex;flex-wrap:wrap;align-items:center;gap:12px 20px;margin-top:28px}
+.svc-cta p{font-size:15px;color:var(--soft);max-width:26em}
+.deliv{background:var(--deep);color:var(--slide)}
+.deliv .lead{color:#c7bde6}
+.tabs{display:flex;flex-wrap:wrap;gap:10px;margin-top:40px}
+.tabs button{font:inherit;font-weight:700;font-size:16px;min-height:46px;padding:0 20px;border-radius:8px;border:1.5px solid #6b55b8;background:transparent;color:var(--slide);cursor:pointer;transition:transform .15s}
+.tabs button:hover{transform:translateY(-2px)}
+.tabs button[aria-pressed=true]{background:var(--eos);border-color:var(--eos);color:#1e1b19}
+.tabs button:focus-visible{outline:3px solid var(--eos);outline-offset:3px}
+.panel{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:22px;margin-top:24px}
+.win{background:#1b1435;border:1px solid #4a3a7a;border-radius:12px;overflow:hidden}
+.win header{display:flex;align-items:center;gap:8px;padding:12px 16px;border-bottom:1px solid #4a3a7a;font-size:14px;color:#a99ed0}
+.win header svg{width:16px;height:16px;flex:none}
+.stack{display:grid;gap:22px;align-content:start}
+.guide{padding:18px 22px 22px;display:grid;gap:12px}
+.guide h3{font-size:16px;font-stretch:110%;color:#fff}
+.guide p{color:#e4ddf7;font-size:16px;margin-top:2px}
+.legend{display:flex;align-items:center;gap:8px;padding:0 20px 18px;font-size:14px;color:#c7bde6}
+.legend i{width:10px;height:10px;border-radius:2px;background:var(--eos)}
+.win pre{margin:0;padding:18px 20px 22px;font:400 15px/1.75 "DM Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:#e4ddf7}
+.win .dir{color:#a99ed0}
+.win .new{color:var(--eos)}
+.win .cmd{color:#fff}
+.win .ok{color:#7ee0a8}
+.perks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:44px;border-top:1px solid #4a3a7a;padding-top:28px}
+.perks b{display:block;font-size:20px;font-weight:800;font-stretch:115%;letter-spacing:-.01em}
+.perks span{color:#c7bde6;font-size:15px}
+.fine{font-size:14px;color:var(--soft)}
+.stats{display:flex;flex-wrap:wrap;gap:12px clamp(24px,3vw,40px);border-top:1px solid var(--rule);padding-top:14px}
+.stats b{display:block;white-space:nowrap;font-variant-numeric:tabular-nums;font-size:clamp(20px,1.9vw,26px);font-weight:800;font-stretch:125%;letter-spacing:-.02em;line-height:1.1}
+.stats div{max-width:12em}
+.stats span{display:block;margin-top:4px;font-size:14px;line-height:1.4;color:var(--soft)}
+.flag{font-size:15px;font-weight:600;color:var(--hema)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:48px}
+.proj{background:var(--card);border-radius:12px;padding:26px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--rule);transition:border-color .2s}
+.proj:hover{border-color:var(--hema)}
+.proj.big{grid-column:span 2;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:12px 36px;align-items:center}
+.big .txt{display:flex!important;flex-direction:column;gap:12px}
+.art{aspect-ratio:16/9;border-radius:8px;background:light-dark(#f1eef4,#2a2624);color:var(--hema)}
+.proj p{color:var(--soft)}
+.built{font-size:15px;color:var(--soft);margin-top:auto;padding-top:4px}
+.built b{color:var(--ink);font-weight:600}
+.code{font-weight:700;text-decoration:none;align-self:flex-start;border-bottom:2px solid var(--eos);padding:6px 0}
+.code:hover{color:var(--eos)}
+.skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:48px}
+.sk{border-radius:12px;padding:26px;background:var(--card);border:1px solid var(--rule)}
+.sk h3{font-size:20px}
+.sk>p{color:var(--soft);font-size:15px;margin-top:4px}
+.sk ul{margin-top:16px}
+.sk li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--rule)}
+.dots{display:flex;gap:5px;align-items:center}
+.dots i{width:12px;height:12px;border-radius:50%;box-shadow:inset 0 0 0 1.5px var(--soft)}
+.dots i.on{background:var(--eos);box-shadow:none}
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px;margin-top:48px;counter-reset:s}
+.steps li{border-top:3px solid var(--ink);padding-top:18px;counter-increment:s}
+.steps li::before{content:counter(s);display:block;font-weight:800;font-stretch:125%;font-size:44px;line-height:1;color:var(--eos);margin-bottom:12px}
+.steps p{color:var(--soft);margin-top:8px}
+.about{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:32px 72px;align-items:center}
+.about figure{margin:0}
+.about img{width:100%;height:auto;border-radius:8px}
+.about figcaption{font-size:14px;color:var(--soft);margin-top:12px;max-width:34em}
+.about .txt p{font-size:19px}
+.about .txt p+p{margin-top:16px;font-size:17px;color:var(--soft)}
+.close{background:var(--graph);color:var(--slide)}
+.close h2{font-size:clamp(40px,7vw,96px);line-height:.95;letter-spacing:-.04em}
+.close .lead{color:var(--warm)}
+.ways{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 40px;margin-top:54px;border-top:1px solid #3a3531}
+.ways a{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px 0;text-decoration:none;border-bottom:1px solid #3a3531;flex-wrap:wrap}
+.ways span{color:var(--warm)}
+.ways b{font-size:clamp(18px,2vw,24px);font-weight:700;overflow-wrap:anywhere}
+.ways a:hover b{color:var(--eos)}
+footer{background:var(--graph);color:var(--warm);font-size:14px;padding-block:0 32px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+@media(max-width:980px){.top{grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr);gap:32px 36px}.panel{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}.skills{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.skills .sk:last-child{grid-column:span 2}}
+@media(max-width:760px){nav .links{display:none}.top{grid-template-columns:minmax(0,1fr)}.who{max-width:240px;margin-bottom:-36px;order:2}.split,.about{grid-template-columns:minmax(0,1fr)}.sticky{position:static}.grid{grid-template-columns:minmax(0,1fr)}.proj.big{grid-column:auto;display:flex}.about figure{max-width:520px}.ways{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:560px){.stats{flex-direction:column}.stats div{max-width:none}.tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.tabs button{padding:0 6px;font-size:14px}.perks,.stats{grid-template-columns:minmax(0,1fr);gap:14px}.stats{gap:8px}.stats div{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}.facts{gap:12px;padding:24px 0 32px}.facts b{font-size:24px}.facts span{font-size:13px;line-height:1.4;display:block;margin-top:4px}.steps,.skills{grid-template-columns:minmax(0,1fr)}.skills .sk:last-child{grid-column:auto}.svc li{grid-template-columns:minmax(0,1fr)}.svc svg{grid-row:auto;width:44px;height:44px}nav .wrap{flex-wrap:nowrap;gap:12px}.mark{font-size:16px}nav .btn{padding:0 14px;font-size:14px;min-height:44px}}
+@media(max-width:370px){.mark{font-size:16px;white-space:nowrap}nav .btn{white-space:nowrap;padding-inline:12px;font-size:14px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.proj,.tabs button{transition:none}.btn:hover,.tabs button:hover{transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to Content</a>
+<nav>
+  <div class="wrap">
+    <a class="mark" href="#top" translate="no"><i></i><span style="margin-left:14px">Brian Franck</span></a>
+    <div class="links"><a href="#services">Services</a><a href="#delivery">What You Get</a><a href="#work">Work</a><a href="#skills">Skills</a></div>
+    <a class="btn pink" data-fiverr href="https://www.fiverr.com/brianfranck_">Hire Me on Fiverr</a>
+  </div>
+</nav>
+
+<main id="main">
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <h1><span>Messy data in,</span> <span>clear answers out.</span></h1>
+        <p class="role">I’m <b translate="no">Brian Franck</b>, a Python developer and data analyst in Lisbon.</p>
+        <p class="pitch">I write the Python that kills your boring work, finds what your numbers are hiding and builds models that actually hold up.</p>
+        <div class="cta"><a class="btn pink" data-fiverr href="https://www.fiverr.com/brianfranck_">Hire Me on Fiverr</a><a class="btn line" href="#work">See My Work</a></div>
+        <p class="assure"><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="none" stroke="#ec5f8f" stroke-width="1.8"/><path d="M5.2 9.3l2.5 2.4 5-5.2" fill="none" stroke="#ec5f8f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Send a sample file first. You see the plan and price before you pay.</p>
+      </div>
+      <div class="who">
+        <img src="photo.jpeg" alt="Portrait of Brian Franck" width="1086" height="1448" fetchpriority="high">
+      </div>
+    </div>
+  </div>
+  <div class="strip" id="strip"><canvas id="tissue" tabindex="0" role="img" aria-label="Interactive strip of messy data: scattered files, a broken spreadsheet, unlabelled points, a noisy signal and jumbled code. A lens follows the pointer and shows the same thing cleaned up. Use the arrow keys to move the lens."></canvas></div>
+  <div class="wrap">
+    <div class="hint"><p><b id="hintVerb">Move your cursor over the mess</b>, or focus the strip and use the arrow keys. Outside: your data as it arrives. Inside: after I’m done with it.</p><div class="ctl"><span id="att" aria-hidden="true">Under the lens: Python automation</span><button class="pause" id="lensToggle" type="button" aria-pressed="false">Pause Lens</button></div><p class="sr" id="attLive" aria-live="polite"></p></div>
+    <div class="facts">
+      <div><b>5</b><span>kinds of job, one standard</span></div>
+      <div><b>6</b><span>projects with every line public</span></div>
+      <div><b>Lisbon</b><span>Western European Time</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="services">
+  <div class="wrap split">
+    <div class="sticky">
+      <h2>Hand me the mess</h2>
+      <p class="lead">Every job ships with working code, a guide and a straight explanation. No black boxes, no jargon, no surprises. Not sure what you need? Message me and we’ll figure it out fast.</p>
+    </div>
+    <div><ul class="svc" id="svc"></ul><div class="svc-cta"><a class="btn pink" data-fiverr href="https://www.fiverr.com/brianfranck_">Tell Me About Your Job</a><p>Times are typical. Your plan gives the exact date.</p></div></div>
+  </div>
+</section>
+
+<section class="band deliv" id="delivery">
+  <div class="wrap">
+    <h2>What lands in your inbox</h2>
+    <p class="lead" style="max-width:36em">Not a zip of mystery files. A folder you can open, one command that runs it, and a guide written for people who don’t code. Pick a job to see an example.</p>
+    <div class="tabs" role="group" aria-label="Example deliveries" id="tabs"></div>
+    <div class="panel" id="panel"></div>
+    <div class="perks">
+      <div><b>Runs with one command</b><span>No setup puzzles. The guide covers it.</span></div>
+      <div><b>Tested on your data</b><span>Not on a toy example.</span></div>
+      <div><b>Revisions included</b><span>Not right yet? I fix it.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Proof, not promises</h2>
+    <p class="lead" style="max-width:40em">Research AI, signals, hospital data, images, even a whole Linux desktop. Every line of code is public. Go check.</p>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="band" id="skills" style="padding-top:0">
+  <div class="wrap">
+    <h2>What I bring</h2>
+    <p class="lead">Honest levels. I’d rather promise less and deliver early.</p>
+    <div class="skills" id="skilllist"></div>
+  </div>
+</section>
+
+<section class="band" style="padding-top:0">
+  <div class="wrap">
+    <h2>Four steps to done</h2>
+    <ol class="steps">
+      <li><h3>Tell me the problem</h3><p>Send a message and a sample file. That’s it.</p></li>
+      <li><h3>Get a plan and a price</h3><p>You know exactly what you get and when, before I start.</p></li>
+      <li><h3>I build and test it</h3><p>I run it on your files and check every output.</p></li>
+      <li><h3>Done, delivered</h3><p>Code, guide and a plain summary, ready to use.</p></li>
+    </ol>
+    <div class="cta" style="margin-top:40px"><a class="btn pink" data-fiverr href="https://www.fiverr.com/brianfranck_">Start With Step 1 on Fiverr</a></div>
+  </div>
+</section>
+
+<section class="band" id="about" style="padding-top:0">
+  <div class="wrap about">
+    <figure><img src="plate.jpg" alt="Art print: hundreds of small grey squares scattered at random on the left gradually line up into a perfect grid of pink and violet bands on the right, with a thin ring marking the crossing point." width="1600" height="1800" loading="lazy"><figcaption>Plate II, drawn in Python for this site: scattered marks lining up into order, left to right.</figcaption></figure>
+    <div class="txt">
+      <h2 style="margin-bottom:22px">Hi, I’m Brian</h2>
+      <p>I work where medicine meets machine learning, in Lisbon. In that world a wrong number can matter for a patient.</p>
+      <p>So I check everything, keep every step reproducible and explain results in plain words. You get that same care on every job, from a ten-line script to a full analysis. I work on Linux and every project I can share is on GitHub.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band close" id="contact">
+  <div class="wrap">
+    <h2>Your data is waiting. Let’s go.</h2>
+    <p class="lead" style="font-size:20px;max-width:30em">Message me on Fiverr today. You get a clear plan and a price first, then I get to work.</p>
+    <div class="cta"><a class="btn pink" data-fiverr href="https://www.fiverr.com/brianfranck_">Hire Me on Fiverr</a></div>
+    <p class="assure"><svg viewBox="0 0 18 18" aria-hidden="true"><circle cx="9" cy="9" r="8" fill="none" stroke="#ec5f8f" stroke-width="1.8"/><path d="M5.2 9.3l2.5 2.4 5-5.2" fill="none" stroke="#ec5f8f" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Send a sample file first. You see the plan and price before you pay.</p>
+    <div class="ways">
+      <a href="https://github.com/BrianFFranck"><span>GitHub</span><b translate="no">BrianFFranck</b></a>
+      <a href="mailto:brianferrarif@gmail.com"><span>Email</span><b>brianferrarif@gmail.com</b></a>
+    </div>
+  </div>
+</section>
+</main>
+<footer><div class="wrap"><span>© 2026 <span translate="no">Brian Franck</span></span><span>Lisbon, Portugal</span></div></footer>
+
+<script>
+{
+const FIVERR_URL = "https://www.fiverr.com/brianfranck_";
+for (const a of document.querySelectorAll('[data-fiverr]')) a.href = FIVERR_URL;
+
+const EOS = '#ec5f8f';
+let seed = 7;
+const rnd = () => (seed = seed * 16807 % 2147483647) / 2147483647;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+/* services */
+const icons = {
+  auto: `<circle cx="28" cy="28" r="17" fill="none" stroke="var(--hema)" stroke-width="4" stroke-dasharray="9 5"/><circle cx="28" cy="28" r="7" fill="${EOS}"/>`,
+  data: `<rect x="8" y="30" width="9" height="18" rx="2" fill="var(--hema)"/><rect x="23" y="18" width="9" height="30" rx="2" fill="var(--hema)" opacity=".6"/><rect x="38" y="8" width="9" height="40" rx="2" fill="${EOS}"/>`,
+  ml: `<g fill="var(--hema)"><circle cx="10" cy="16" r="5"/><circle cx="10" cy="40" r="5"/><circle cx="28" cy="10" r="5"/><circle cx="28" cy="28" r="5"/><circle cx="28" cy="46" r="5"/></g><circle cx="46" cy="28" r="7" fill="${EOS}"/><g stroke="var(--hema)" stroke-width="1.5" opacity=".5"><path d="M10 16L28 10M10 16L28 28M10 16L28 46M10 40L28 10M10 40L28 28M10 40L28 46M28 10L46 28M28 28L46 28M28 46L46 28"/></g>`,
+  img: `<rect x="6" y="6" width="44" height="44" rx="8" fill="none" stroke="var(--hema)" stroke-width="4"/><path d="M10 34 L20 34 L24 18 L30 42 L34 28 L46 28" fill="none" stroke="${EOS}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>`,
+  fix: `<path d="M14 18 L6 28 L14 38 M42 18 L50 28 L42 38" fill="none" stroke="var(--hema)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="28" cy="28" r="7" fill="${EOS}"/>`
+};
+const services = [
+  ['auto', 'Python automation', 'Stop doing it by hand. Excel merges, file renaming and sorting, the same weekly report: one command and it’s done.', 'A script you run with one command, plus a guide.', '2–4 days'],
+  ['data', 'Data cleaning and analysis', 'Messy spreadsheets become one clean table, and the numbers finally tell you something.', 'Clean data, charts and a short written summary.', '3–5 days'],
+  ['ml', 'Machine learning models', 'Models that predict and classify, tested on data they’ve never seen, so they work in the real world.', 'The trained model, its scores and the code to retrain it.', '5–10 days'],
+  ['img', 'Images, video and signals', 'Photos, microscope slides, video and sensor signals, measured and filtered properly.', 'Processed outputs and a reusable pipeline.', '4–7 days'],
+  ['fix', 'Fix or improve Python code', 'Bugs found, slow scripts made fast, code made readable, tests added so it stays fixed.', 'Fixed code and a note on what changed.', '1–3 days']
+];
+const clock = `<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6.6" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M8 4.6V8l2.4 1.6" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>`;
+document.getElementById('svc').innerHTML = services.map(([k, t, d, g, tm]) => `<li><svg viewBox="0 0 56 56" aria-hidden="true">${icons[k]}</svg><h3>${t}</h3><p>${d}</p><p class="gets"><b>You get:</b> ${g}</p><p class="time">${clock}Usually ${tm}</p></li>`).join('');
+
+/* example deliveries */
+const deliveries = [
+  { tab: 'Data Cleanup', name: 'sales-cleanup', tree: [['d', 'sales-cleanup/'], ['n', '├─ clean_sales.py'], ['n', '├─ README.md'], ['f', '├─ requirements.txt'], ['d', '├─ output/'], ['n', '│  ├─ sales_clean.csv'], ['n', '│  └─ summary.pdf'], ['d', '└─ charts/'], ['n', '   └─ monthly_revenue.png']],
+    guide: ['Cleans your sales files and builds one tidy table, plus a chart of revenue by month.', 'Put new files in the data folder, then run the one command in the terminal box.', 'The clean table is in output/, the chart is in charts/, and summary.pdf explains what changed.'],
+    run: 'python clean_sales.py data/', out: ['Reading 3 files…', 'Dropping duplicate rows…', 'Fixing dates and currency formats…', 'Saved output/sales_clean.csv', 'Saved charts/monthly_revenue.png'] },
+  { tab: 'Automation', name: 'invoice-sorter', tree: [['d', 'invoice-sorter/'], ['n', '├─ sort_invoices.py'], ['n', '├─ README.md'], ['n', '├─ config.yaml'], ['f', '├─ requirements.txt'], ['d', '└─ logs/']],
+    guide: ['Renames your invoice PDFs by date and client, then files them into one folder per month.', 'Drop new invoices in your Downloads folder, then run the one command in the terminal box.', 'Every moved file is listed in logs/, so nothing goes missing.'],
+    run: 'python sort_invoices.py ~/Downloads', out: ['Found new PDF invoices…', 'Renamed by date and client…', 'Moved into folders by month…', 'Wrote a log of every file moved'] },
+  { tab: 'ML Model', name: 'churn-model', tree: [['d', 'churn-model/'], ['n', '├─ train.py'], ['n', '├─ predict.py'], ['n', '├─ model.pkl'], ['n', '├─ report.md'], ['f', '├─ requirements.txt'], ['d', '└─ notebooks/'], ['f', '   └─ exploration.ipynb']],
+    guide: ['Predicts which customers are likely to leave, learned from your past customer data.', 'Save the new customer list as a CSV, then run the one command in the terminal box.', 'Scores are in predictions.csv, and report.md explains how accurate the model was on data it never saw.'],
+    run: 'python predict.py new_customers.csv', out: ['Loaded model.pkl', 'Scored every customer…', 'Saved predictions.csv', 'Test-set scores are in report.md'] }
+];
+const tabs = document.getElementById('tabs'), panel = document.getElementById('panel');
+const ic = d => `<svg viewBox="0 0 16 16" aria-hidden="true"><path d="${d}" fill="none" stroke="#a99ed0" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/></svg>`;
+const folderIcon = ic('M1.8 4.2h4.4l1.4 1.6h6.6v7.4H1.8z'), docIcon = ic('M3.5 1.8h6l3 3v9.4h-9zM9.5 1.8v3h3M5.6 8.2h4.8M5.6 10.8h4.8'), termIcon = ic('M1.8 2.8h12.4v10.4H1.8zM4.4 6.4l2 1.6-2 1.6M8 10h3.4');
+const show = i => {
+  const D = deliveries[i];
+  for (const [j, b] of [...tabs.children].entries()) b.setAttribute('aria-pressed', String(i === j));
+  panel.innerHTML = `
+    <div class="win"><header>${folderIcon}<span>Example delivery: ${esc(D.name)}</span></header>
+      <pre>${D.tree.map(([k, t]) => `<span class="${k === 'd' ? 'dir' : k === 'n' ? 'new' : ''}">${esc(t)}</span>`).join('\n')}</pre><p class="legend"><i></i>Pink: made for your job</p></div>
+    <div class="stack"><div class="win"><header>${docIcon}<span>README.md, the guide you read</span></header>
+      <div class="guide"><div><h3>What it does</h3><p>${esc(D.guide[0])}</p></div><div><h3>How to run it</h3><p>${esc(D.guide[1])}</p></div><div><h3>Where to look</h3><p>${esc(D.guide[2])}</p></div></div></div>
+    <div class="win"><header>${termIcon}<span>Terminal</span></header>
+      <pre><span class="cmd">$ ${esc(D.run)}</span>\n${D.out.map(esc).join('\n')}\n<span class="ok">Done.</span></pre></div></div>`;
+};
+tabs.innerHTML = deliveries.map((D, i) => `<button type="button" aria-pressed="false" aria-controls="panel">${esc(D.tab)}</button>`).join('');
+[...tabs.children].forEach((b, i) => b.addEventListener('click', () => show(i)));
+show(0);
+
+/* project art */
+const art = {
+  iris: () => { seed = 9; let s = `<rect width="320" height="180" fill="#26184d"/>`; for (let r = 0; r < 9; r++) for (let c = 0; c < 18; c++) { const x = 16 + c * 16, y = 18 + r * 16, on = Math.abs(r - 4 + Math.sin(c / 2.2) * 1.6) < 3 - rnd() * .8; if (!on) continue; const hot = Math.hypot(c - 12, (r - 4) * 1.3) < 2.4; s += `<rect x="${x}" y="${y}" width="13" height="13" rx="2" fill="${hot ? '#ffd98a' : rnd() < .5 ? EOS : '#8f7ad6'}" opacity="${hot ? 1 : (.45 + rnd() * .4).toFixed(2)}"/>`; } return s + `<circle cx="214.5" cy="82.5" r="38" fill="none" stroke="#fff" stroke-width="2.5"/>`; },
+  rppg: () => { const g = (x, m, w) => Math.exp(-((x - m) ** 2) / (2 * w * w)); let d = ''; for (let x = 0; x <= 320; x += 2) { const ph = (x / 64) % 1, y = 92 - 56 * g(ph, .2, .07) - 22 * g(ph, .48, .09) - 6 * Math.sin(x / 90); d += (x ? ' L' : 'M') + x + ' ' + y.toFixed(1); } seed = 13; let b = ''; for (let i = 0; i < 26; i++) { const h = i === 7 ? 54 : 4 + g(i, 7, 1.6) * 34 + g(i, 14, 1) * 12 + rnd() * 6; b += `<rect x="${22 + i * 11}" y="${170 - h}" width="7" height="${h.toFixed(1)}" rx="2" fill="${i === 7 ? EOS : 'currentColor'}" opacity="${i === 7 ? 1 : .35}"/>`; } return `<path d="${d}" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>${[0, 1, 2, 3, 4].map(k => `<circle cx="${(k + .2) * 64}" cy="${(36 - 6 * Math.sin((k + .2) * 64 / 90)).toFixed(1)}" r="5" fill="${EOS}"/>`).join('')}<line x1="18" x2="306" y1="170" y2="170" stroke="currentColor" stroke-opacity=".3"/>${b}`; },
+  hemo: () => { seed = 5; let d = '', dots = ''; for (let i = 0; i <= 40; i++) { const x = 8 + i * 7.6, y = 70 + Math.sin(i / 4) * 10 + (i > 22 && i < 31 ? 42 * Math.sin((i - 22) / 9 * Math.PI) : 0) + rnd() * 7; d += (i ? ' L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1); if (y > 104) dots += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="4.5" fill="${EOS}"/>`; } return `<rect x="0" y="104" width="320" height="76" fill="${EOS}" opacity=".1"/><line x1="0" x2="320" y1="104" y2="104" stroke="${EOS}" stroke-dasharray="6 6" stroke-width="2"/><path d="${d}" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"/>${dots}`; },
+  ecg: () => { seed = 3; let s = ''; for (let r = 0; r < 7; r++) for (let c = 0; c < 6; c++) { const x = 22 + c * 48, y = 22 + r * 20, miss = r && rnd() < .13; s += miss ? `<rect x="${x}" y="${y}" width="38" height="10" rx="3" fill="none" stroke="${EOS}" stroke-width="2"/>` : `<rect x="${x}" y="${y}" width="${16 + rnd() * 22 | 0}" height="10" rx="3" fill="currentColor" opacity="${r ? .3 : .85}"/>`; } return s; },
+  myo: () => { seed = 21; const p = []; for (let i = 0; i < 44; i++) p.push([14 + rnd() * 292, 14 + rnd() * 152]); let s = ''; for (let i = 0; i < p.length; i++) for (let j = i + 1; j < p.length; j++) { if (Math.hypot(p[i][0] - p[j][0], p[i][1] - p[j][1]) < 48) s += `<line x1="${p[i][0].toFixed(1)}" y1="${p[i][1].toFixed(1)}" x2="${p[j][0].toFixed(1)}" y2="${p[j][1].toFixed(1)}" stroke="currentColor" stroke-opacity=".35" stroke-width="1.5"/>`; } return s + p.map((q, i) => `<ellipse cx="${q[0].toFixed(1)}" cy="${q[1].toFixed(1)}" rx="${i % 6 ? 6 : 9}" ry="${i % 6 ? 4.5 : 6.5}" fill="${i % 9 === 4 ? EOS : 'currentColor'}"/>`).join(''); },
+  rice: () => { let d = ''; for (let i = 0; i <= 420; i++) { const a = i / 22, r = 3 + a * 4.4; d += (i ? ' L' : 'M') + (160 + Math.cos(a) * r).toFixed(1) + ' ' + (90 + Math.sin(a) * r * .9).toFixed(1); } return `<rect width="320" height="180" fill="#1e1b19"/><path d="${d}" fill="none" stroke="#f4f2f5" stroke-width="2.5"/><circle cx="160" cy="90" r="6" fill="#b3122e"/>`; }
+};
+const projects = [
+  { k: 'iris', big: true, t: 'Iris: AI research on prostate biopsies', kind: 'Personal research project', url: 'https://github.com/BrianFFranck/IRIS',
+    d: 'My biggest build, still in early research. Billions of pixels, one grade, and a model that has to show its work: Iris cuts each biopsy scan into thousands of tiles, finds the ones that matter and points straight at them.',
+    flag: 'Early research. Not a medical device.',
+    stats: [['9,022', 'biopsy images from a public dataset'], ['0.88 ± 0.01', 'agreement with reference grades (QWK)'], ['94%', 'of tumour tissue kept by the tile filter']],
+    fine: 'Validation results on the public PANDA dataset.',
+    tags: ['PyTorch', 'OpenSlide', 'scikit‑image'] },
+  { k: 'hemo', t: 'Blood pressure during surgery', kind: 'Team project', url: 'https://github.com/BrianFFranck/ciencia-dados-Hospital-Saude-projeto-2',
+    d: 'Five hospital data sources merged into one table with a row per surgery, then a clear answer on how stable blood pressure stayed, in six reproducible figures.',
+    tags: ['pandas', 'Matplotlib', 'Seaborn'] },
+  { k: 'ecg', t: 'ECG data audit', kind: 'Team project', url: 'https://github.com/BrianFFranck/ecg-data-audit',
+    d: 'A pipeline that checks clinical ECG records, flags missing values, writes a clean dataset and a quality report, and stops with a clear error on bad input.',
+    tags: ['pandas', 'NumPy', 'Data cleaning'] },
+  { k: 'rppg', big: true, t: 'rPPG vitals', kind: 'Personal project', url: 'https://github.com/BrianFFranck/rppg-vitals',
+    d: 'Heart rate and breathing rate from an ordinary webcam. It tracks the face, reads tiny colour changes in the skin with every heartbeat and turns them into a live pulse, with the waveform, its spectrum and a log to compare against a smartwatch. A research demo, not a medical device.',
+    tags: ['OpenCV', 'MediaPipe', 'Signal processing', 'Streamlit'] },
+  { k: 'myo', t: 'Heart tissue cell network', kind: 'Team project', url: 'https://github.com/BrianFFranck/myocardium-histology-network',
+    d: 'Measures thousands of cells in heart tissue images and links neighbours into a network. A grid index replaced the slow all-pairs search, and profiling proved the speed-up.',
+    tags: ['Python', 'NumPy', 'Pillow', 'Algorithms'] },
+  { k: 'rice', t: 'A whole Linux desktop, installed by one script', kind: 'Personal project', url: 'https://github.com/BrianFFranck/CatchyOs-Rice',
+    d: 'A Junji Ito inspired desktop theme: five animated desktops, ink-bleed transitions, custom window buttons and sounds. One script installs all of it, and another puts the old setup back.',
+    tags: ['Linux', 'KDE Plasma', 'Shell scripting'] }
+];
+document.getElementById('grid').innerHTML = projects.map(p => `
+  <article class="proj${p.big ? ' big' : ''}">
+    <svg class="art" viewBox="0 0 320 180" preserveAspectRatio="xMidYMid meet" aria-hidden="true">${art[p.k]()}</svg>
+    <div class="txt" style="display:contents">
+    <h3>${esc(p.t)}</h3>
+    ${p.flag ? `<p class="flag">${esc(p.flag)}</p>` : ''}
+    <p>${esc(p.d)}</p>
+    ${p.stats ? `<div class="stats">${p.stats.map(([b, s]) => `<div><b>${b}</b><span>${s}</span></div>`).join('')}</div><p class="fine">${p.fine}</p>` : ''}
+    <p class="built"><b>${esc(p.kind)}.</b> Built with ${p.tags.join(', ')}</p>
+    <a class="code" href="${p.url}" aria-label="View the Code on GitHub: ${esc(p.t)}">View the Code on GitHub</a>
+    </div>
+  </article>`).join('');
+
+/* skills */
+const skills = [
+  ['Strongest', 'What I use every day', 3, ['Python', 'pandas', 'NumPy']],
+  ['Comfortable', 'Used in real projects', 2, ['Machine learning', 'PyTorch', 'Data analysis', 'Data visualization', 'Computer vision', 'Python automation', 'Linux']],
+  ['Learning', 'Getting better every week', 1, ['SQL', 'Web scraping']]
+];
+document.getElementById('skilllist').innerHTML = skills.map(([h, sub, n, list]) => `<div class="sk"><h3>${h}</h3><p>${sub}</p><ul>${list.map(s => `<li><span>${s}</span><span class="dots" role="img" aria-label="${n} of 3">${[1, 2, 3].map(i => `<i class="${i <= n ? 'on' : ''}"></i>`).join('')}</span></li>`).join('')}</ul></div>`).join('');
+
+/* hero strip: messy data outside the lens, the same data cleaned inside it */
+const strip = document.getElementById('strip'), cv = document.getElementById('tissue'), ctx = cv.getContext('2d'), attOut = document.getElementById('att');
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const raw = document.createElement('canvas'), clean = document.createElement('canvas');
+const ALL = [['files', 'Python automation', 'Files'], ['table', 'Data cleaning and analysis', 'Spreadsheets'], ['ml', 'Machine learning models', 'Predictions'], ['wave', 'Images, video and signals', 'Signals'], ['code', 'Fix or improve Python code', 'Code']];
+let zones = ALL, paused = false, liveT = 0, lensPath = [], W = 0, H = 0, lens = { x: 0, y: 0 }, target = null, idleT = 0, visible = true, raf = 0, zw = 1;
+const PINK = '#ec5f8f', VIO = '#7a5bd0', GREY = '#8a8079', SLIDE = '#f4f2f5';
+const fileShape = (c, x, y, w, h, rot, col) => { c.save(); c.translate(x, y); c.rotate(rot); c.fillStyle = col; c.beginPath(); c.moveTo(-w / 2, -h / 2); c.lineTo(w / 2 - 5, -h / 2); c.lineTo(w / 2, -h / 2 + 5); c.lineTo(w / 2, h / 2); c.lineTo(-w / 2, h / 2); c.closePath(); c.fill(); c.restore(); };
+const drawZone = (k, r, cl, x0, w) => {
+  const top = H * .16, bot = H * .78, mid = (top + bot) / 2;
+  if (k === 'files') {
+    const cols = Math.max(4, Math.floor((w - 40) / 24)), n = cols * 4, colours = [PINK, VIO, '#b06fcf'];
+    const items = Array.from({ length: n }, (_, i) => ({ c: colours[i % 3], x: x0 + 20 + rnd() * (w - 40), y: top + rnd() * (bot - top), rot: (rnd() - .5) * 1.4 }));
+    items.forEach(f => fileShape(r, f.x, f.y, 15, 19, f.rot, GREY));
+    [...items].sort((a, b) => colours.indexOf(a.c) - colours.indexOf(b.c)).forEach((f, i) => fileShape(cl, x0 + (w - (cols - 1) * 24) / 2 + (i % cols) * 24, mid - 45 + Math.floor(i / cols) * 30, 15, 19, 0, f.c));
+  } else if (k === 'table') {
+    const cols = 4, rows = 7, cw = (w - 40) / cols, rh = (bot - top) / rows, fr = [.85, .55, .7, .45];
+    for (let rr = 0; rr < rows; rr++) for (let c = 0; c < cols; c++) {
+      const x = x0 + 20 + c * cw, y = top + rr * rh;
+      cl.fillStyle = rr === 0 ? PINK : VIO; cl.globalAlpha = rr === 0 ? 1 : .75; cl.fillRect(x, y, (cw - 8) * fr[c], rh * .55); cl.globalAlpha = 1;
+      const roll = rnd();
+      if (roll < .14) continue;
+      r.fillStyle = GREY; r.fillRect(x + (rnd() - .5) * 30, y + (rnd() - .5) * 16, (cw - 8) * (.2 + rnd() * 1.1), rh * (.3 + rnd() * .5));
+      if (roll > .9) { r.strokeStyle = PINK; r.lineWidth = 1.5; r.setLineDash([3, 3]); r.strokeRect(x, y, cw - 10, rh * .55); r.setLineDash([]); }
+    }
+    cl.strokeStyle = 'rgba(244,242,245,.25)'; cl.lineWidth = 1;
+    for (let rr = 1; rr < rows; rr++) { const y = top + rr * rh - rh * .2; cl.beginPath(); cl.moveTo(x0 + 20, y); cl.lineTo(x0 + w - 20, y); cl.stroke(); }
+  } else if (k === 'ml') {
+    const c1 = [x0 + w * .34, top + (bot - top) * .35], c2 = [x0 + w * .66, top + (bot - top) * .7];
+    for (let i = 0; i < 64; i++) { const g = i % 2, c = g ? c2 : c1, a = rnd() * 6.28, d = Math.sqrt(rnd()) * Math.min(w * .22, (bot - top) * .38); const x = c[0] + Math.cos(a) * d, y = c[1] + Math.sin(a) * d * .8;
+      r.fillStyle = GREY; r.beginPath(); r.arc(x, y, 4, 0, 6.28); r.fill();
+      cl.fillStyle = g ? VIO : PINK; cl.beginPath(); cl.arc(x, y, 4.5, 0, 6.28); cl.fill(); }
+    cl.strokeStyle = 'rgba(244,242,245,.6)'; cl.lineWidth = 1.5; cl.setLineDash([5, 5]); cl.beginPath(); cl.moveTo(x0 + w * .2, bot); cl.lineTo(x0 + w * .8, top); cl.stroke(); cl.setLineDash([]);
+  } else if (k === 'wave') {
+    const g = (x, m, s) => Math.exp(-((x - m) ** 2) / (2 * s * s)), period = Math.max(50, w / 4), amp = (bot - top) * .45;
+    const yc = x => mid + amp * .35 - amp * g((x / period) % 1, .3, .07) - amp * .35 * g((x / period) % 1, .58, .09);
+    r.strokeStyle = GREY; r.lineWidth = 2; r.beginPath(); cl.strokeStyle = PINK; cl.lineWidth = 3; cl.beginPath();
+    for (let x = 16; x <= w - 16; x += 2) { const y = yc(x), noisy = y + (rnd() - .5) * 26 + Math.sin(x / 13) * 9 + (x / w - .5) * 30; x === 16 ? (r.moveTo(x0 + x, noisy), cl.moveTo(x0 + x, y)) : (r.lineTo(x0 + x, noisy), cl.lineTo(x0 + x, y)); }
+    r.stroke(); cl.stroke();
+    cl.fillStyle = SLIDE; for (let x = period * .3; x < w - 16; x += period) if (x > 16) { cl.beginPath(); cl.arc(x0 + x, yc(x), 4.5, 0, 6.28); cl.fill(); }
+  } else if (k === 'code') {
+    const ind = [0, 1, 1, 2, 2, 1, 0, 1, 2, 1], lh = (bot - top) / ind.length, cols = [VIO, PINK, '#b8aee0'];
+    ind.forEach((n, i) => { const y = top + i * lh; let x = x0 + 22 + n * 18; const toks = 1 + (i * 7 % 3); let rx = x0 + 22 + rnd() * 50;
+      for (let t = 0; t < toks; t++) { const tw = 18 + ((i * 13 + t * 29) % 40); cl.fillStyle = cols[(i + t) % 3]; cl.fillRect(x, y, tw, lh * .5); x += tw + 6;
+        r.fillStyle = GREY; r.fillRect(rx + (rnd() - .5) * 10, y + (rnd() - .5) * 5, tw * (.6 + rnd() * .8), lh * .5); rx += tw + rnd() * 14; }
+      if (i === 4) { r.strokeStyle = PINK; r.lineWidth = 1.5; r.beginPath(); for (let q = 0; q < 8; q++) r.lineTo(x0 + 30 + q * 7, y + lh * .62 + (q % 2) * 3); r.stroke(); } });
+  }
+  for (const c of [r, cl]) { c.fillStyle = c === r ? '#8f867e' : '#d9d2cb'; c.font = '600 13px Archivo, system-ui, sans-serif'; c.textAlign = 'center'; c.fillText(zones.find(z => z[0] === k)[2], x0 + w / 2, H - 12); c.textAlign = 'start'; }
+};
+const build = () => {
+  const rc = cv.getBoundingClientRect(); W = rc.width; H = rc.height;
+  const dpr = Math.min(devicePixelRatio || 1, 2);
+  for (const c of [cv, raw, clean]) { c.width = W * dpr; c.height = H * dpr; c.getContext('2d').setTransform(dpr, 0, 0, dpr, 0, 0); }
+  zones = W < 700 ? ALL.filter(z => ['files', 'table', 'wave'].includes(z[0])) : ALL;
+  zw = W / zones.length; seed = 99;
+  const r = raw.getContext('2d'), cl = clean.getContext('2d');
+  zones.forEach(([k], i) => drawZone(k, r, cl, i * zw, zw));
+  lensPath = zones.map((_, i) => [zw * (i + .5), H * .47]);
+  if (!target) { const s0 = lensPath[Math.min(1, lensPath.length - 1)]; lens.x = s0[0]; lens.y = s0[1]; }
+};
+const RAD = () => Math.max(56, Math.min(112, zw * .36));
+let lastZone = '';
+const paint = () => {
+  ctx.clearRect(0, 0, W, H);
+  ctx.globalAlpha = .8; ctx.drawImage(raw, 0, 0, W, H); ctx.globalAlpha = 1;
+  const rad = RAD();
+  ctx.save(); ctx.beginPath(); ctx.arc(lens.x, lens.y, rad, 0, Math.PI * 2); ctx.clip();
+  ctx.fillStyle = '#1e1b19'; ctx.fillRect(lens.x - rad, lens.y - rad, rad * 2, rad * 2); ctx.drawImage(clean, 0, 0, W, H); ctx.restore();
+  ctx.beginPath(); ctx.arc(lens.x, lens.y, rad, 0, Math.PI * 2); ctx.lineWidth = 2.5; ctx.strokeStyle = SLIDE; ctx.stroke();
+  ctx.beginPath(); ctx.arc(lens.x, lens.y, rad + 7, 0, Math.PI * 2); ctx.lineWidth = 1; ctx.strokeStyle = 'rgba(244,242,245,.35)'; ctx.stroke();
+  const z = zones[Math.max(0, Math.min(zones.length - 1, Math.floor(lens.x / zw)))][1];
+  if (z !== lastZone) { lastZone = z; attOut.textContent = 'Under the lens: ' + z; }
+};
+const tick = now => {
+  raf = 0;
+  if (!target && !still && !paused && lensPath.length) { const t = now / 1000, seg = 3.2, i = Math.floor(t / seg) % lensPath.length, f = Math.min(1, (t % seg) / 1.6), e = f < .5 ? 2 * f * f : 1 - (-2 * f + 2) ** 2 / 2, a = lensPath[(i + lensPath.length - 1) % lensPath.length], b = lensPath[i]; lens.x = a[0] + (b[0] - a[0]) * e; lens.y = a[1] + (b[1] - a[1]) * e; }
+  else if (target) { lens.x += (target.x - lens.x) * .25; lens.y += (target.y - lens.y) * .25; }
+  paint();
+  if (visible && ((!still && !paused) || (target && Math.hypot(target.x - lens.x, target.y - lens.y) > .5))) raf = requestAnimationFrame(tick);
+};
+const kick = () => { if (!raf && visible) raf = requestAnimationFrame(tick); };
+const point = e => { target = { x: e.offsetX, y: e.offsetY }; clearTimeout(idleT); kick(); };
+cv.addEventListener('pointermove', point);
+cv.addEventListener('pointerdown', point);
+cv.addEventListener('pointerleave', () => { idleT = setTimeout(() => { target = null; kick(); }, 6000); });
+cv.addEventListener('keydown', e => { const m = { ArrowLeft: [-30, 0], ArrowRight: [30, 0], ArrowUp: [0, -30], ArrowDown: [0, 30] }[e.key]; if (!m) return; e.preventDefault(); target = { x: Math.max(0, Math.min(W, (target ? target.x : lens.x) + m[0])), y: Math.max(0, Math.min(H, (target ? target.y : lens.y) + m[1])) }; kick(); clearTimeout(liveT); liveT = setTimeout(() => { document.getElementById('attLive').textContent = attOut.textContent; }, 400); });
+if (matchMedia('(pointer: coarse)').matches) document.getElementById('hintVerb').textContent = 'Drag across the strip';
+const toggle = document.getElementById('lensToggle');
+if (still) toggle.hidden = true;
+toggle.addEventListener('click', () => { paused = !paused; toggle.setAttribute('aria-pressed', String(paused)); toggle.textContent = paused ? 'Play Lens' : 'Pause Lens'; kick(); });
+const stripObs = new ResizeObserver(() => { build(); paint(); kick(); });
+stripObs.observe(strip);
+const viewObs = new IntersectionObserver(es => { visible = es[0].isIntersecting; kick(); });
+viewObs.observe(strip);
+if (document.fonts) document.fonts.ready.then(() => { build(); paint(); });
+}
+</script>
+</body>
+</html>
